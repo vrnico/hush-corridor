@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hush Corridor — an anti-echo-chamber for your feed</title>
+<meta name="description" content="Hush Corridor is an anti-echo-chamber for the algorithmic web. Merge feeds with a friend. Ask AI for the opposite of what you'd watch. Step out of the loop.">
+<meta property="og:title" content="Hush Corridor — anti-echo-chamber for your feed">
+<meta property="og:description" content="Step out of the algorithm. Merge feeds with a friend, or ask AI for the opposite of what you're being shown.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230c0d0c'/><line x1='16' y1='4' x2='16' y2='28' stroke='%23c9a76b' stroke-width='1.5'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0c0d0c;
+    --ink: #d8d2c4;
+    --dim: #6a665a;
+    --warm: #c9a76b;
+    --warm-soft: rgba(201, 167, 107, 0.08);
+    --warm-border: rgba(201, 167, 107, 0.28);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 5rem 1.5rem 4rem;
+  }
+  main { max-width: 36rem; width: 100%; }
+
+  .corridor-mark {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    color: var(--dim);
+    font-size: 0.78rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-bottom: 4rem;
+  }
+  .corridor-mark::before,
+  .corridor-mark::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--dim);
+    opacity: 0.35;
+  }
+
+  h1 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 300;
+    font-size: clamp(2.4rem, 6vw, 3.6rem);
+    line-height: 1.05;
+    letter-spacing: -0.012em;
+    margin-bottom: 1.75rem;
+  }
+  h1 em {
+    font-style: italic;
+    color: var(--warm);
+    font-weight: 300;
+  }
+
+  .tagline {
+    font-family: "Fraunces", Georgia, serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    line-height: 1.45;
+    color: var(--ink);
+    opacity: 0.78;
+    margin-bottom: 3rem;
+  }
+
+  p { margin-bottom: 1.4rem; }
+  p.dim { color: var(--dim); font-size: 0.92rem; }
+
+  .pillars { list-style: none; margin: 2.75rem 0; padding-left: 0; }
+  .pillars li {
+    border-left: 1px solid var(--dim);
+    padding-left: 1.25rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.9;
+  }
+  .pillars li strong {
+    color: var(--warm);
+    font-weight: 400;
+    font-family: "Fraunces", Georgia, serif;
+    font-style: italic;
+    font-size: 1.05rem;
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+
+  .cta {
+    margin: 3.5rem 0 2rem;
+    padding: 2rem;
+    border: 1px solid var(--warm-border);
+    background: var(--warm-soft);
+  }
+  .cta p { margin-bottom: 1.25rem; }
+
+  .btn {
+    display: inline-block;
+    padding: 0.85rem 1.6rem;
+    background: var(--warm);
+    color: var(--bg);
+    text-decoration: none;
+    font-size: 0.92rem;
+    letter-spacing: 0.06em;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  .btn:hover { background: #d9b87a; }
+
+  footer {
+    margin-top: 5rem;
+    color: var(--dim);
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    text-align: center;
+  }
+
+  ::selection { background: var(--warm); color: var(--bg); }
+</style>
+</head>
+<body>
+<main>
+  <div class="corridor-mark">Hush Corridor</div>
+
+  <h1>Step out of the <em>echo</em>.</h1>
+  <p class="tagline">An anti-echo-chamber for the algorithmic web.</p>
+
+  <p>YouTube watches you watch, and shows you back to yourself. The longer you stay, the smaller the room gets. The algorithm calls it a recommendation. It's actually a mirror.</p>
+
+  <p>Hush Corridor is a quieter way through &mdash; a passage out of the feed loop, where you can finally see the things your algorithm decided you didn't want.</p>
+
+  <ul class="pillars">
+    <li>
+      <strong>Merge feeds with a friend.</strong>
+      Blend recommendations with someone whose internet looks nothing like yours.
+    </li>
+    <li>
+      <strong>Ask AI for the opposite.</strong>
+      Get suggestions for what you're <em>not</em> being shown &mdash; deliberately, oppositionally.
+    </li>
+    <li>
+      <strong>Shape your own corridor.</strong>
+      You stay in control. The algorithm doesn't.
+    </li>
+  </ul>
+
+  <div class="cta">
+    <p>We're building it. Want to know when it's ready?</p>
+    <!-- TODO: replace REPLACE_WITH_TALLY_FORM_ID with your actual Tally form ID (the part after tally.so/r/) -->
+    <a
+      href="https://tally.so/r/Xx1zld"
+      data-tally-open="Xx1zld"
+      data-tally-layout="modal"
+      class="btn"
+    >Join the waitlist</a>
+  </div>
+
+  <p class="dim">Or DM us &mdash; we read every message.</p>
+
+  <footer>quiet &middot; slow &middot; ours</footer>
+</main>
+<script async src="https://tally.so/widgets/embed.js"></script>
+</body>
+</html>
